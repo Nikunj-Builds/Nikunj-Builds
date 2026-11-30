@@ -24,5 +24,7 @@ I'm on a mission to **build and ship projects every month** — learning by doin
 | Project | Description |
 | :--- | :--- |
 | **EGO** | A simple AI chatbot built in Python |
+| **AdbGUI** | Android Device Control from Your Desktop |
+| **ChatApp-Python** | Chat Over the Internet |
 
 *More projects coming soon — watch this space.*
