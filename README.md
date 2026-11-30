@@ -9,9 +9,9 @@ I'm on a mission to **build and ship projects every month** — learning by doin
 ### 🚀 Currently working on
 - Building my portfolio (aiming for 25+ shipped projects before I turn 18)
 - Going deeper into Python & backend development
-- learning C programming
 
 ### 📚 Currently learning
+- C/C++
 - Python
 - Git & GitHub
 - Linux (I use Arch, btw 🐧)
